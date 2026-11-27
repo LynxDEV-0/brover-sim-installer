@@ -18,4 +18,4 @@ cd brover-sim-installer
 chmod +x install_ros2_brover.sh
 ./install_ros2_brover.sh
 ```
-Следуйте инструкциям.
+Следуйте инструкциям. После завершения установки перезапустите компьютер.
