@@ -12,7 +12,7 @@ cd brover-sim-installer
 >sudo apt install git
 >```
 
-## Запустите установку:
+## Установить:
 Сделайте файл исполняймым и запустите его.
 ```
 chmod +x install_ros2_brover.sh
